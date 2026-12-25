@@ -23,7 +23,7 @@ const TOKEN_KEY = 'krikbuzz.token';
 
 export const api = axios.create({
   baseURL: import.meta.env.VITE_API_BASE ?? 'http://localhost:8080/api',
-  timeout: 12000,
+  timeout: 90000,
   headers: {
     'Content-Type': 'application/json',
   },
