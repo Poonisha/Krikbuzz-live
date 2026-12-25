@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-navy-950 text-slate-100 font-body antialiased;
+  }
+  ::selection {
+    @apply bg-neon-500/30 text-neon-400;
+  }
+  :focus-visible {
+    outline: 2px solid theme('colors.neon.500');
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-navy-850/70 backdrop-blur-md border border-white/5 rounded-2xl shadow-lg shadow-black/30;
+  }
+  .neon-btn {
+    @apply inline-flex items-center justify-center gap-2 bg-neon-600 text-navy-950 font-semibold rounded-xl px-5 py-2.5
+      transition-all duration-200 hover:bg-neon-500 hover:shadow-[0_0_24px_rgba(61,255,136,0.35)] active:scale-95
+      disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .ghost-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 font-semibold border border-white/10
+      text-slate-200 transition-all duration-200 hover:border-neon-600/60 hover:text-neon-400 active:scale-95
+      disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .field-input {
+    @apply w-full rounded-xl bg-navy-900 border border-white/10 px-4 py-2.5 text-slate-100 placeholder:text-slate-500
+      transition-colors duration-200 focus:border-neon-600 focus:outline-none;
+  }
+  .section-title {
+    @apply font-display text-lg font-semibold tracking-wide text-slate-100 uppercase;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-navy-600 rounded-full;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}

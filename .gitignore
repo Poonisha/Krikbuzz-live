@@ -1,0 +1,17 @@
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+Frontend/.env.*
+
+# Backend
+Backend/target/
+Backend/.settings/
+Backend/.env
+Backend/.env.*
+
+# IDE and system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
